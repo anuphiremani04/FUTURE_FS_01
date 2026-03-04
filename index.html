@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anup I Hiremani - Web Developer & Software Engineering Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Anup</span>
+                <span class="logo-dot">.</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#tech-stack" class="nav-link">Tech Stack</a></li>
+                <li><a href="#architecture" class="nav-link">Architecture</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="gradient-wave"></div>
+            <div class="particles-container" id="particles"></div>
+            <div class="abstract-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-word">Building</span>
+                    <span class="title-word">Modern</span>
+                    <span class="title-word">Web</span>
+                    <span class="title-word">Solutions</span>
+                </h1>
+                <p class="hero-tagline">
+                    Web Developer & Software Engineering Student | Creating innovative digital experiences through clean code and thoughtful design
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="document.getElementById('skills').scrollIntoView({behavior: 'smooth'})">Explore Portfolio</button>
+                    <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact Me</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-dot"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a passionate software engineering student with a deep interest in web development and modern technologies. I thrive on solving real-world problems through clean, efficient code and thoughtful design patterns.
+                    </p>
+                    <p class="about-desc">
+                        My journey in tech has been driven by curiosity and a desire to understand how systems work. From frontend interfaces to backend architectures, I'm committed to continuous learning and building solutions that make a difference.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+
+            <div class="skills-grid">
+                <!-- Frontend Development -->
+                <div class="skill-category glass">
+                    <h3 class="category-title">Frontend Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Programming Languages -->
+                <div class="skill-category glass">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Database -->
+                <div class="skill-category glass">
+                    <h3 class="category-title">Backend & Database</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">PHP</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Technologies & Concepts -->
+                <div class="skill-category glass">
+                    <h3 class="category-title">Concepts & Emerging Tech</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">AI Integration</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Blockchain Concepts</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">ML Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack Visualization -->
+    <section id="tech-stack" class="tech-stack">
+        <div class="container">
+            <h2 class="section-title">Technology Stack</h2>
+            
+            <div class="tech-visualization">
+                <div class="tech-bubble-container" id="techBubbles">
+                    <div class="tech-bubble" data-tech="HTML" data-desc="Semantic markup and accessibility">
+                        <span class="tech-icon">🏗️</span>
+                        <span class="tech-name">HTML</span>
+                    </div>
+                    <div class="tech-bubble" data-tech="CSS" data-desc="Modern styling with animations">
+                        <span class="tech-icon">🎨</span>
+                        <span class="tech-name">CSS</span>
+                    </div>
+                    <div class="tech-bubble" data-tech="JavaScript" data-desc="Interactive experiences">
+                        <span class="tech-icon">⚡</span>
+                        <span class="tech-name">JavaScript</span>
+                    </div>
+                    <div class="tech-bubble" data-tech="Python" data-desc="Data processing and automation">
+                        <span class="tech-icon">🐍</span>
+                        <span class="tech-name">Python</span>
+                    </div>
+                    <div class="tech-bubble" data-tech="PHP" data-desc="Server-side development">
+                        <span class="tech-icon">🔧</span>
+                        <span class="tech-name">PHP</span>
+                    </div>
+                    <div class="tech-bubble" data-tech="MySQL" data-desc="Relational database design">
+                        <span class="tech-icon">🗄️</span>
+                        <span class="tech-name">MySQL</span>
+                    </div>
+                    <div class="tech-bubble" data-tech="Blockchain" data-desc="Distributed systems">
+                        <span class="tech-icon">⛓️</span>
+                        <span class="tech-name">Blockchain</span>
+                    </div>
+                    <div class="tech-bubble" data-tech="ML" data-desc="Pattern recognition">
+                        <span class="tech-icon">🤖</span>
+                        <span class="tech-name">Machine Learning</span>
+                    </div>
+                </div>
+
+                <div class="tech-tooltip" id="techTooltip">
+                    <h4 id="tooltipTitle">Technology</h4>
+                    <p id="tooltipDesc">Description</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Architecture Diagram -->
+    <section id="architecture" class="architecture">
+        <div class="container">
+            <h2 class="section-title">Web System Architecture</h2>
+            
+            <div class="architecture-diagram">
+                <div class="arch-flow">
+                    <!-- User Node -->
+                    <div class="arch-node" data-node="user" data-title="User" data-points="Interacts with web applications through browsers or devices|Initiates requests by clicking links, submitting forms, or navigating pages|Receives responses and views rendered content">
+                        <div class="node-content">
+                            <div class="node-icon">👤</div>
+                            <div class="node-label">User</div>
+                        </div>
+                        <div class="node-tooltip">The end user interacting with your application</div>
+                    </div>
+
+                    <!-- Connection Arrow -->
+                    <div class="arch-arrow">
+                        <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+                            <path d="M 0 20 L 85 20" class="arch-line"></path>
+                            <polygon points="85,20 95,20 90,15" class="arch-arrowhead"></polygon>
+                        </svg>
+                    </div>
+
+                    <!-- Frontend Node -->
+                    <div class="arch-node" data-node="frontend" data-title="Frontend" data-points="Built with HTML, CSS, and JavaScript for user interface|Handles user interactions and validates input before sending to server|Renders data dynamically and manages the visual presentation">
+                        <div class="node-content">
+                            <div class="node-icon">🖥️</div>
+                            <div class="node-label">Frontend</div>
+                        </div>
+                        <div class="node-tooltip">HTML, CSS, JavaScript interface layer</div>
+                    </div>
+
+                    <!-- Connection Arrow -->
+                    <div class="arch-arrow">
+                        <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+                            <path d="M 0 20 L 85 20" class="arch-line"></path>
+                            <polygon points="85,20 95,20 90,15" class="arch-arrowhead"></polygon>
+                        </svg>
+                    </div>
+
+                    <!-- Server Node -->
+                    <div class="arch-node" data-node="server" data-title="Server" data-points="Processes requests received from the frontend|Executes business logic and performs necessary computations|Communicates with database to retrieve or store data">
+                        <div class="node-content">
+                            <div class="node-icon">⚙️</div>
+                            <div class="node-label">Server</div>
+                        </div>
+                        <div class="node-tooltip">Backend processing and business logic</div>
+                    </div>
+
+                    <!-- Connection Arrow -->
+                    <div class="arch-arrow">
+                        <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+                            <path d="M 0 20 L 85 20" class="arch-line"></path>
+                            <polygon points="85,20 95,20 90,15" class="arch-arrowhead"></polygon>
+                        </svg>
+                    </div>
+
+                    <!-- Database Node -->
+                    <div class="arch-node" data-node="database" data-title="Database" data-points="Stores all application data in organized tables and relationships|Retrieves data quickly based on queries from the server|Ensures data integrity, security, and efficient management">
+                        <div class="node-content">
+                            <div class="node-icon">💾</div>
+                            <div class="node-label">Database</div>
+                        </div>
+                        <div class="node-tooltip">Data persistence and retrieval</div>
+                    </div>
+
+                    <!-- Connection Arrow (Return) -->
+                    <div class="arch-arrow arch-arrow-return">
+                        <svg viewBox="0 0 100 40" preserveAspectRatio="none">
+                            <path d="M 100 20 L 15 20" class="arch-line"></path>
+                            <polygon points="15,20 5,20 10,15" class="arch-arrowhead"></polygon>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="arch-description">
+                    <p>Click any component above to learn how the web system architecture works. Data flows from users through frontend interfaces to backend servers, where it's processed and stored in databases. Responses flow back to provide seamless user experiences.</p>
+                    <div class="arch-info-panel" id="archInfoPanel" style="display: none;">
+                        <h4 id="infoPanelTitle"></h4>
+                        <ul id="infoPanelPoints"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+
+            <div class="contact-content">
+                <div class="contact-form-wrapper glass">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder="Your Name" required>
+                            <div class="form-highlight"></div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder="Your Email" required>
+                            <div class="form-highlight"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-input form-textarea" placeholder="Your Message" rows="5" required></textarea>
+                            <div class="form-highlight"></div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">Send Message</button>
+                    </form>
+                    <div class="form-message" id="formMessage"></div>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Contact me through the form</h3>
+                    <p style="color: var(--light-text); margin-top: 1.5rem; line-height: 1.8;">Fill out the contact form to get in touch. I'll respond to your message as soon as possible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#tech-stack">Tech Stack</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Anup I Hiremani | Built with <span class="heart">❤️</span> using HTML, CSS and JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
